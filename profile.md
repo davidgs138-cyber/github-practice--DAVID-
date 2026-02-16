@@ -14,3 +14,6 @@ I want to improve my Git and GitHub workflow skills and understand collaborative
 
 ## Fun Fact
 I enjoy solving challenging technical problems!
+
+## Career Goal
+I aim to become a skilled developer and work on impactful real-world projects.
